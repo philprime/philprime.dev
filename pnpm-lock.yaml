@@ -200,10 +200,10 @@ importers:
         version: 12.2.0(puppeteer@25.19.0)
       '@shopify/prettier-plugin-liquid':
         specifier: ^1.10.2
-        version: 1.11.8(prettier@3.10.1)
+        version: 1.11.8(prettier@3.10.2)
       prettier:
         specifier: ^3.8.3
-        version: 3.10.1
+        version: 3.10.2
       puppeteer:
         specifier: 25.19.0
         version: 25.19.0
@@ -1210,8 +1210,8 @@ packages:
     resolution: {integrity: sha512-SoSL4+OSEtR99LHFZQiJLkT59C5B1amGO1NzTwj7TT1qCUgUO6hxOvzkOYxD+vMrXBM3XJIKzokoERdqQq/Zmg==}
     engines: {node: ^10 || ^12 || >=14}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -1678,11 +1678,11 @@ snapshots:
     dependencies:
       line-column: 1.0.2
 
-  '@shopify/prettier-plugin-liquid@1.11.8(prettier@3.10.1)':
+  '@shopify/prettier-plugin-liquid@1.11.8(prettier@3.10.2)':
     dependencies:
       '@shopify/liquid-html-parser': 2.12.3
       html-styles: 1.0.0
-      prettier: 3.10.1
+      prettier: 3.10.2
 
   '@swc/helpers@0.5.21':
     dependencies:
@@ -2429,7 +2429,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.1
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   process-warning@3.0.0: {}
 
